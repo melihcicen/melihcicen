@@ -1,31 +1,19 @@
-### Hi, I'm Melih 👋
+Network, Linux infrastructure, and AWS cloud engineering — based in Chicago, IL.
 
-I'm an aspiring **Cloud Engineer** based in the **Greater Boston Area**, building hands-on experience with AWS and modern infrastructure tools.
+Before I had a certificate to my name, I ran game servers and a small VPS hosting business, handling Linux administration, DNS, firewall rules, and real outages for paying users. Most of what is here comes out of weekly homelab and cloud lab work.
 
-🎓 **Certifications**
-- CompTIA A+
-- Cisco Certified Network Associate (CCNA)
-- AWS Cloud Practitioner (in progress)
+### Certifications
+- Cisco CCNA Cybersecurity (200-201 CBROPS)
+- Google IT Support Professional Certificate
+- IBM IT Support Professional Certificate
+- CompTIA A+ (Core 1 passed, Core 2 in progress)
 
-🛠️ **Skills & Tools**
-- **Networking:** TCP/IP, Routing, Switching, VLANs, Subnetting, DNS, DHCP
-- **Systems:** Windows, Linux, Active Directory, Office 365
-- **Cloud:** AWS (EC2, S3, VPC, IAM, Lambda)
-- **Scripting:** Python, Bash, PowerShell
-- **Tools:** Git, Docker, Terraform (learning)
+### Stack
+- **Networking:** TCP/IP, routing & switching, VLANs, subnetting, DNS, DHCP, VPNs, firewall rules
+- **Systems:** Linux (Ubuntu/Debian), Windows, Active Directory, Microsoft 365, Entra ID, Intune
+- **Cloud & IaC:** AWS (VPC, EC2, S3, IAM, CloudWatch), Microsoft Azure, Terraform
+- **Scripting:** Python, Bash
 
-📚 **Currently Learning**
-- AWS Solutions Architect Associate
-- Infrastructure as Code with Terraform
-- Linux administration
-
-💼 **Looking For**
-- IT Support / Help Desk / Cloud Support roles in Boston area
-- Open to remote and hybrid opportunities
-
-📫 **Reach Me**
-- LinkedIn: https://www.linkedin.com/in/melih-cicen-a5ab40361/
-
----
-
-⭐ Check out my pinned repositories below for hands-on labs and projects!
+### Lab Repositories
+- [vps-baseline](https://github.com/melihcicen/vps-baseline) — `ss` / `sshd -T` port & SSH auditor and Ubuntu first-boot baseline script with `sshd -t` rollback protection
+- [aws-vpc-lab](https://github.com/melihcicen/aws-vpc-lab) — 2-AZ AWS VPC Terraform baseline with CloudWatch Flow Logs, cost-safe NAT toggle, and Python CIDR subnet calculator
